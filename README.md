@@ -32,7 +32,7 @@ A real-time chat backend built using Node.js, TypeScript, MySQL, and Firebase Fi
 ### 1. Clone the project
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/ayushi1955/chat-backend.git
 cd chat-backend
 ```
 
@@ -84,7 +84,6 @@ Configure the table columns, primary keys, foreign keys, and unique indexes acco
 4. Save the JSON file inside the `credentials` folder.
 5. Configure the credentials path in `.env`.
 
-**Important:** Never upload your service account JSON file or `.env` file to GitHub.
 
 ### 6. Run the project
 
